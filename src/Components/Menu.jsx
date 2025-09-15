@@ -8,7 +8,7 @@ const Menu = ({items}) => {
         {...} - operador spread - pega os dados já existentes e junta com o novo
         */}
         {items.map((item)=>(
-            <MeuITem key={item.id} {...item}/>
+            <MenuItem key={item.id} {...item}/>
         ))}
     </div>
   )
